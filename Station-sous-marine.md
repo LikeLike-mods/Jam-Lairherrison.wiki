@@ -25,6 +25,8 @@ Pour rouiller un bloc : 8 blocs autour d'un seau d'eau à l'établi, ça en donn
 
 ![Porte cassée, porte ouverte et porte fermée](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/portes.jpg)
 
+Tout le détail sur la page [[Porte coulissante|Porte-coulissante]].
+
 5 tôles + 1 piston, ça en donne 2. Elle fait 2 blocs de haut et glisse sur le côté quand tu cliques dessus ou avec de la redstone.
 
 La **porte cassée** (porte + seau d'eau) est coincée à moitié ouverte : impossible de l'ouvrir, elle tremble juste avec un bruit de métal.
@@ -33,27 +35,27 @@ La **porte cassée** (porte + seau d'eau) est coincée à moitié ouverte : impo
 
 ![Une pompe à air branchée sur des cuves et des grilles d'aération, sous l'eau](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/tuyaux.jpg)
 
-- **Tuyau** : 3 tôles. Ils se raccordent tout seuls entre eux comme la redstone, et aussi aux cuves, machines, grilles d'aération et consoles
-- **Machine** (la pompe à air) : tôles + redstone + cuivre. Clic droit pour l'allumer. Elle fait respirer les joueurs sous l'eau à 6 blocs autour d'elle, et l'air passe dans les tuyaux : chaque grille d'aération branchée au bout fait respirer à 4 blocs autour d'elle. Avec une seule pompe tu peux donner de l'air à toute ta station
-- **Grille d'aération** : barreaux de fer + tôle. Son ventilo tourne, et sous l'eau elle souffle des bulles qui te font remonter comme un ascenseur
-- **Cuve** : des tôles en forme de chaudron. Si tu les empiles elles se collent en une seule grande cuve
-- **Vanne** : levier + colorant rouge + fer. Tu la tournes et elle donne du courant comme un levier
+- **[[Tuyau]]** : 3 tôles. Ils se raccordent tout seuls entre eux comme la redstone, et aussi aux cuves, machines, grilles d'aération et consoles
+- **Machine** (la [[pompe à air|Pompe-à-air]]) : tôles + redstone + cuivre. Clic droit pour l'allumer. Elle fait respirer les joueurs sous l'eau à 6 blocs autour d'elle, et l'air passe dans les tuyaux : chaque grille d'aération branchée au bout fait respirer à 4 blocs autour d'elle. Avec une seule pompe tu peux donner de l'air à toute ta station
+- **[[Grille d'aération|Grille-d'aération]]** : barreaux de fer + tôle. Son ventilo tourne, et sous l'eau elle souffle des bulles qui te font remonter comme un ascenseur
+- **[[Cuve]]** : des tôles en forme de chaudron. Si tu les empiles elles se collent en une seule grande cuve
+- **[[Vanne]]** : levier + colorant rouge + fer. Tu la tournes et elle donne du courant comme un levier
 
 ## Les lumières
 
 ![Les lampes dans le noir](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/lumieres.jpg)
 
-- **Lampe industrielle** : se fixe partout (sol, mur, plafond)
-- **Bande lumineuse** : vitres + poudre de pierre lumineuse
-- **Projecteur** : il éclaire jusqu'à 24 blocs devant lui, avec des petites poussières qui brillent dans le faisceau. Parfait pour voir au fond d'une fosse
-- **Lampe d'urgence** (lampe + colorant rouge) : c'est un détecteur. Elle reste éteinte tant que tout va bien, et dès qu'un monstre arrive à 12 blocs elle clignote en rouge avec un bip et envoie du courant (pour fermer une porte par exemple)
-- **Lampe cassée** : elle grésille, c'est tout
+- **[[Lampe industrielle|Lampe-industrielle]]** : se fixe partout (sol, mur, plafond)
+- **[[Bande lumineuse|Bande-lumineuse]]** : vitres + poudre de pierre lumineuse
+- **[[Projecteur]]** : il éclaire jusqu'à 24 blocs devant lui, avec des petites poussières qui brillent dans le faisceau. Parfait pour voir au fond d'une fosse
+- **[[Lampe d'urgence|Lampe-d'urgence]]** (lampe + colorant rouge) : c'est un détecteur. Elle reste éteinte tant que tout va bien, et dès qu'un monstre arrive à 12 blocs elle clignote en rouge avec un bip et envoie du courant (pour ouvrir une porte par exemple)
+- **[[Lampe cassée|Lampe-industrielle]]** : elle grésille, c'est tout
 
 Toutes les lampes s'allument et s'éteignent au clic droit, ou avec une impulsion de redstone.
 
 ## Le reste
 
-- **Console de contrôle** : c'est un sonar. Tu appuies, ping, et toutes les créatures à 32 blocs se mettent à briller pendant 6 secondes. Tu les vois à travers les murs et le noir. Ça envoie aussi une petite impulsion de redstone
-- **Caisse métallique** et **tonneau rouillé** : des coffres de 27 places
-- **Câbles** : ficelle + cuivre. Ils pendent, on peut grimper dedans, et ils font des étincelles de temps en temps
+- **[[Console de contrôle|Console-de-contrôle]]** : c'est un sonar. Tu appuies, ping, et toutes les créatures à 32 blocs se mettent à briller pendant 6 secondes. Tu les vois à travers les murs et le noir. Ça envoie aussi une petite impulsion de redstone
+- **[[Caisse métallique et tonneau rouillé|Caisse-et-tonneau]]** : des coffres de 27 places
+- **[[Câbles]]** : ficelle + cuivre. Ils pendent, on peut grimper dedans, et ils font des étincelles de temps en temps
 - **Panneau danger** : tôle + colorants jaune et noir
