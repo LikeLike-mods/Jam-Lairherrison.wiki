@@ -13,4 +13,4 @@ Le bruit des vagues vient de l'enregistrement "Ocean Waves on a Tropical Beach" 
 
 NeoForge, GeckoLib pour les animations, Blockbench pour les modèles.
 
-Une partie du code a été faite avec l'aide d'une IA (Claude), qui m'a aussi bien aidé à me servir de GitHub XD
+Une partie du code et ce wiki ont été faits avec l'aide d'une IA (Claude), qui m'a aussi bien aidé à me servir de GitHub XD
