@@ -1,3 +1,5 @@
+![Fleurs, plantes carnivores et noix de coco](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/plantes.jpg)
+
 ## La noix de coco
 
 Elles pendent sous les feuilles de palmier et tombent quand il n'y a plus de feuilles au-dessus. Tu peux aussi les poser par terre ou les accrocher sous des feuilles.

@@ -2,6 +2,8 @@ Tout un tas de blocs pour construire des stations sous-marines bien rouillées. 
 
 Pour rouiller un bloc : 8 blocs autour d'un seau d'eau à l'établi, ça en donne 8 rouillés (et tu récupères le seau).
 
+![Une salle de station sous-marine](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/station.jpg)
+
 ## Construire
 
 - **Tôle d'acier** : 4 lingots de fer en losange, ça en donne 4. C'est la base de presque tout

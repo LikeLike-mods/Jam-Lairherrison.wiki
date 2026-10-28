@@ -1,5 +1,7 @@
 ## À la surface
 
+![Les mobs de la plage et de la jungle](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/mobs.jpg)
+
 | Mob | Où | Ce qu'il lâche | À savoir |
 |---|---|---|---|
 | Crabe | plage | pince de crabe, crabe cru, poudre d'os | il te pince si tu le tapes. On peut l'élever, les bébés ont leur propre modèle |
@@ -14,6 +16,8 @@
 La pince de crabe : tant que t'en as une dans l'inventaire tu gagnes +10 de portée pour casser et poser des blocs. Par contre chaque pince tient 12 blocs (seulement ceux que t'atteins grâce à la portée en plus), après elle casse. Le crabe cru se cuit au four, au fumoir ou au feu de camp.
 
 ## Dans les abysses
+
+![Les mobs des abysses](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/abysses.jpg)
 
 | Mob | Ce qu'il lâche | À savoir |
 |---|---|---|

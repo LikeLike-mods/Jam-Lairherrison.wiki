@@ -1,5 +1,7 @@
 Les abysses commencent sous Y=36 au large de l'atoll et descendent jusqu'à -95 à peu près. C'est là que ça devient sérieux.
 
+![Les bestioles des abysses](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/abysses.jpg)
+
 ## Le noir
 
 Plus tu descends, moins tu vois loin. Tout au fond tu vois à peine à 10 blocs, et la vue "respire" un peu comme quand un warden est à côté. Prends de quoi t'éclairer.
@@ -25,6 +27,8 @@ La baudroie et le poisson-dragon peuvent lâcher leur crâne.
 À la table de forgeron, tu peux fusionner le crâne vivant avec un casque en diamant, en netherite ou avec le casque de scaphandre. Ça garde les enchantements du casque, ça protège pareil, et ça éclaire toujours.
 
 ## Le scaphandre
+
+![Le scaphandre, le casque-crâne et le sous-marin](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/scaphandre.jpg)
 
 Une armure en cuivre, aussi solide que le fer, qui se répare au cuivre.
 
