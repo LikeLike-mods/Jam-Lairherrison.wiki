@@ -4,9 +4,7 @@ L'idée : un atoll tropical tout mignon en surface... et des abysses bien flippa
 
 ## Comment on y va
 
-Tu te noies dans un océan de l'Overworld. Au lieu de mourir, tu tombes dans le noir quelques secondes et tu te réveilles échoué sur la plage de l'atoll.
-
-Pour repartir, pour l'instant c'est la conque : tu souffles dedans et ça te ramène là où tu t'étais noyé (ça va sûrement changer avant la fin de la jam).
+Pour l'instant on y va avec la conque : tu souffles dedans et tu atterris sur l'atoll. Tu resouffles dedans pour revenir là où tu étais. Un autre moyen d'y aller arrive bientôt.
 
 ## Les pages
 
