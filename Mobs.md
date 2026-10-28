@@ -1,0 +1,27 @@
+## À la surface
+
+| Mob | Où | Ce qu'il lâche | À savoir |
+|---|---|---|---|
+| Crabe | plage | pince de crabe, crabe cru, poudre d'os | il te pince si tu le tapes. On peut l'élever, les bébés ont leur propre modèle |
+| Bernard-l'ermite | plage | coquille de nautile, poudre d'os | trop mignon, il fait rien de mal |
+| Mouette | plage | plumes | |
+| Gecko | jungle | colorant vert clair | il s'enfuit quand tu approches |
+| Grenouille dendrobate | jungle | œil d'araignée | **elle empoisonne**, touche pas |
+| Toucan | jungle | plumes, colorant orange | |
+| Papillon | jungle | colorant bleu clair | il va se poser sur les fleurs |
+| Méduse | océan | boule de slime | **elle empoisonne** aussi |
+
+La pince de crabe : tant que t'en as une dans l'inventaire tu gagnes +4 de portée pour casser et poser des blocs. Par contre ça l'use à chaque bloc. Le crabe cru se cuit au four, au fumoir ou au feu de camp.
+
+## Dans les abysses
+
+| Mob | Ce qu'il lâche | À savoir |
+|---|---|---|
+| Baudroie des abysses | morue, poche d'encre luisante, crâne des abysses | elle a une loupiote sur la tête qui éclaire autour d'elle |
+| Poisson-dragon | morue, cristaux de prismarine, crâne des abysses | |
+| Grandgousier | morue, écaille des abysses | |
+| Calmar vampire | poche d'encre, poche d'encre luisante | il t'aveugle |
+| Isopode géant | carapace de tortue, poudre d'os | il traîne au fond et il attaque |
+| Léviathan (par Oesphy) | des coraux | énorme, il mord. Fuyez |
+
+Tous les mobs ont leurs propres sons (cris, quand ils ont mal, quand ils meurent), avec les sous-titres.

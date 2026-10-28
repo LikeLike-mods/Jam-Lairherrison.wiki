@@ -1,0 +1,47 @@
+Tout un tas de blocs pour construire des stations sous-marines bien rouillées. Presque tout se pose sous l'eau, et la plupart des blocs ont une version rouillée.
+
+Pour rouiller un bloc : 8 blocs autour d'un seau d'eau à l'établi, ça en donne 8 rouillés (et tu récupères le seau).
+
+## Construire
+
+- **Tôle d'acier** : 4 lingots de fer en losange, ça en donne 4. C'est la base de presque tout
+- au tailleur de pierre, la tôle donne : tôle striée, tôle ondulée, panneau riveté, escaliers, dalles, muret, grille
+- **Grille d'acier** : 4 barreaux de fer. On voit à travers. Il y a aussi la passerelle (dalle) et l'escalier en grille
+- **Poutrelle** : 7 lingots de fer en forme de I
+- **Bloc de signalisation** : tôle + colorants jaune et noir
+- **Béton de station** : pierre lisse + gravier
+- **Verre blindé** : fer, verre et obsidienne. Il résiste aux explosions. La **vitre blindée** en est la version vitre
+- **Hublot** : tôle + verre blindé
+- **Échelle en métal** : des pépites de fer
+- **Trappe en acier** : 4 tôles, elle s'ouvre à la main
+
+## Les portes coulissantes
+
+5 tôles + 1 piston, ça en donne 2. Elle fait 2 blocs de haut et glisse sur le côté quand tu cliques dessus ou avec de la redstone.
+
+La **porte cassée** (porte + seau d'eau) est coincée à moitié ouverte : impossible de l'ouvrir, elle tremble juste avec un bruit de métal.
+
+## Les tuyaux et l'air
+
+- **Tuyau** : 3 tôles. Ils se raccordent tout seuls entre eux comme la redstone, et aussi aux cuves, machines, grilles d'aération et consoles
+- **Machine** (la pompe à air) : tôles + redstone + cuivre. Clic droit pour l'allumer. Elle fait respirer les joueurs sous l'eau à 6 blocs autour d'elle, et l'air passe dans les tuyaux : chaque grille d'aération branchée au bout fait respirer à 4 blocs autour d'elle. Avec une seule pompe tu peux donner de l'air à toute ta station
+- **Grille d'aération** : barreaux de fer + tôle. Son ventilo tourne, et sous l'eau elle souffle des bulles qui te font remonter comme un ascenseur
+- **Cuve** : des tôles en forme de chaudron. Si tu les empiles elles se collent en une seule grande cuve
+- **Vanne** : levier + colorant rouge + fer. Tu la tournes et elle donne du courant comme un levier
+
+## Les lumières
+
+- **Lampe industrielle** : se fixe partout (sol, mur, plafond)
+- **Bande lumineuse** : vitres + poudre de pierre lumineuse
+- **Projecteur** : il éclaire jusqu'à 24 blocs devant lui, avec des petites poussières qui brillent dans le faisceau. Parfait pour voir au fond d'une fosse
+- **Lampe d'urgence** (lampe + colorant rouge) : c'est un détecteur. Elle reste éteinte tant que tout va bien, et dès qu'un monstre arrive à 12 blocs elle clignote en rouge avec un bip et envoie du courant (pour fermer une porte par exemple)
+- **Lampe cassée** : elle grésille, c'est tout
+
+Toutes les lampes s'allument et s'éteignent au clic droit, ou avec une impulsion de redstone.
+
+## Le reste
+
+- **Console de contrôle** : c'est un sonar. Tu appuies, ping, et toutes les créatures à 32 blocs se mettent à briller pendant 6 secondes. Tu les vois à travers les murs et le noir. Ça envoie aussi une petite impulsion de redstone
+- **Caisse métallique** et **tonneau rouillé** : des coffres de 27 places
+- **Câbles** : ficelle + cuivre. Ils pendent, on peut grimper dedans, et ils font des étincelles de temps en temps
+- **Panneau danger** : tôle + colorants jaune et noir
