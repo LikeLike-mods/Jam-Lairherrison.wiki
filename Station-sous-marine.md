@@ -6,6 +6,8 @@ Pour rouiller un bloc : 8 blocs autour d'un seau d'eau à l'établi, ça en donn
 
 ## Construire
 
+![Tous les blocs pleins, en neuf et en rouillé](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/blocs.jpg)
+
 - **Tôle d'acier** : 4 lingots de fer en losange, ça en donne 4. C'est la base de presque tout
 - au tailleur de pierre, la tôle donne : tôle striée, tôle ondulée, panneau riveté, escaliers, dalles, muret, grille
 - **Grille d'acier** : 4 barreaux de fer. On voit à travers. Il y a aussi la passerelle (dalle) et l'escalier en grille
@@ -17,13 +19,19 @@ Pour rouiller un bloc : 8 blocs autour d'un seau d'eau à l'établi, ça en donn
 - **Échelle en métal** : des pépites de fer
 - **Trappe en acier** : 4 tôles, elle s'ouvre à la main
 
+![Escaliers, dalles, murets, poutrelles, échelle et vitres blindées](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/passerelle.jpg)
+
 ## Les portes coulissantes
+
+![Porte cassée, porte ouverte et porte fermée](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/portes.jpg)
 
 5 tôles + 1 piston, ça en donne 2. Elle fait 2 blocs de haut et glisse sur le côté quand tu cliques dessus ou avec de la redstone.
 
 La **porte cassée** (porte + seau d'eau) est coincée à moitié ouverte : impossible de l'ouvrir, elle tremble juste avec un bruit de métal.
 
 ## Les tuyaux et l'air
+
+![Une pompe à air branchée sur des cuves et des grilles d'aération, sous l'eau](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/tuyaux.jpg)
 
 - **Tuyau** : 3 tôles. Ils se raccordent tout seuls entre eux comme la redstone, et aussi aux cuves, machines, grilles d'aération et consoles
 - **Machine** (la pompe à air) : tôles + redstone + cuivre. Clic droit pour l'allumer. Elle fait respirer les joueurs sous l'eau à 6 blocs autour d'elle, et l'air passe dans les tuyaux : chaque grille d'aération branchée au bout fait respirer à 4 blocs autour d'elle. Avec une seule pompe tu peux donner de l'air à toute ta station
@@ -32,6 +40,8 @@ La **porte cassée** (porte + seau d'eau) est coincée à moitié ouverte : impo
 - **Vanne** : levier + colorant rouge + fer. Tu la tournes et elle donne du courant comme un levier
 
 ## Les lumières
+
+![Les lampes dans le noir](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/lumieres.jpg)
 
 - **Lampe industrielle** : se fixe partout (sol, mur, plafond)
 - **Bande lumineuse** : vitres + poudre de pierre lumineuse
