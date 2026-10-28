@@ -11,7 +11,7 @@
 | Papillon | jungle | colorant bleu clair | il va se poser sur les fleurs |
 | Méduse | océan | boule de slime | **elle empoisonne** aussi |
 
-La pince de crabe : tant que t'en as une dans l'inventaire tu gagnes +4 de portée pour casser et poser des blocs. Par contre ça l'use à chaque bloc. Le crabe cru se cuit au four, au fumoir ou au feu de camp.
+La pince de crabe : tant que t'en as une dans l'inventaire tu gagnes +4 de portée pour casser et poser des blocs. Par contre chaque pince tient 12 blocs (seulement ceux que t'atteins grâce à la portée en plus), après elle casse. Le crabe cru se cuit au four, au fumoir ou au feu de camp.
 
 ## Dans les abysses
 
