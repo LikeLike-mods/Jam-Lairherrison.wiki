@@ -27,5 +27,10 @@ La pince de crabe : tant que t'en as une dans l'inventaire tu gagnes +10 de port
 | Calmar vampire | poche d'encre, poche d'encre luisante | il t'aveugle |
 | Isopode géant | carapace de tortue, poudre d'os | il traîne au fond et il attaque |
 | Léviathan (par Oesphy) | des coraux | énorme, il mord. Fuyez |
+| Crabe yéti | ficelle, poudre d'os | dans les champs hydrothermaux, il marche au fond et agite ses pinces poilues. Inoffensif |
+| Poisson-hache | morue, poudre lumineuse | en banc dans les plaines et le récif, il a des points lumineux sous le ventre |
+| Calmar colossal | poches d'encre, encre luisante, parfois un cristal de kyber | au fond des fosses. Ses tentacules te ralentissent et il crache de l'encre qui aveugle quand tu le blesses |
+
+Dans la dimension des abysses, les bestioles apparaissent pas trop loin de toi, donc tu en croises toujours quelques-unes.
 
 Tous les mobs ont leurs propres sons (cris, quand ils ont mal, quand ils meurent), avec les sous-titres.

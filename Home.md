@@ -6,14 +6,16 @@ L'idée : un atoll tropical tout mignon en surface... et des abysses bien flippa
 
 ## Comment on y va
 
-Pour l'instant on y va avec la conque : tu souffles dedans et tu atterris sur l'atoll. Tu resouffles dedans pour revenir là où tu étais. Un autre moyen d'y aller arrive bientôt.
+On y va avec la conque : tu souffles dedans et tu atterris sur l'atoll. Tu resouffles dedans pour revenir là où tu étais.
+
+Et pour les vraies abysses : au large de l'atoll, nage tout au fond d'une faille.
 
 ## Les pages
 
 - [[L'atoll|Atoll]] : les biomes, la plage, la jungle
 - [[Mobs]] : toutes les bêtes, où les trouver et ce qu'elles lâchent
 - [[Plantes et nourriture|Plantes-et-nourriture]]
-- [[Les abysses|Abysses]] : pression, scaphandre, crâne, sous-marin
+- [[Les abysses|Abysses]] : pression, scaphandre, sous-marin, failles, la dimension des abysses et ses stations
 - [[Station sous-marine|Station-sous-marine]] : tous les blocs industriels et ce qu'ils font
 - [[Crédits|Credits]]
 

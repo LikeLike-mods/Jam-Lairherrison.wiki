@@ -8,9 +8,30 @@ Elles pendent sous les feuilles de palmier et tombent quand il n'y a plus de feu
 - la demi-noix se mange et se boit, et le lait **soigne le poison** (pratique avec les grenouilles et les méduses)
 - il reste une coque vide, qui donne un bol à l'établi, brûle dans le four et se composte
 
+## Le bananier
+
+![Le bananier et le palmier dattier](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/arbres.jpg)
+
+Il pousse dans la jungle : un tronc fin, de grandes feuilles qui retombent et des régimes de bananes en dessous. Casse un régime pour avoir 3 à 5 bananes (plus avec Fortune). Si tu coupes les feuilles au-dessus, le régime tombe tout seul.
+
+- **banane** : se mange telle quelle
+- **pain à la banane** : 2 bananes + blé + sucre, ça cale bien
+- **chips de banane** : une banane au four, au fumoir ou au feu de camp, ça se mange vite
+- le **tronc de bananier** donne 3 ficelles à l'établi
+
+## Le palmier dattier
+
+Il pousse sur la plage : grand tronc droit, couronne de palmes et grappes de dattes qui pendent dessous (3 à 6 dattes par grappe).
+
+- **dattes** : petites, ça se mange vite
+- **sirop de dattes** : 3 dattes + une fiole, ça se boit comme le miel et ça donne de la **vitesse** pendant 15 secondes
+- la **bûche de palmier dattier** donne 4 planches de palmier
+
+Les pousses des deux arbres se replantent et se mettent en pot.
+
 ## Les fleurs
 
-Hibiscus, oiseau de paradis, frangipanier et lys d'ombre. Elles poussent sur la terre mais aussi sur le sable.
+Hibiscus, oiseau de paradis, frangipanier, lys d'ombre, orchidée tropicale et fleur de jade. Elles poussent sur la terre mais aussi sur le sable.
 
 ## La dionée
 
