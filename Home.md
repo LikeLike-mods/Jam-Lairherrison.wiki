@@ -1,4 +1,4 @@
-Bienvenue sur le wiki de **Bloom and Gloom**, notre mod pour la jam (NeoForge 1.21.1).
+Bienvenue sur le wiki de **The Shell**, notre mod pour la jam (NeoForge 1.21.1).
 
 L'idée : un atoll tropical tout mignon en surface... et des abysses bien flippantes en dessous. Plus tu descends, plus c'est noir, plus la pression t'écrase, et plus les bestioles sont bizarres.
 
