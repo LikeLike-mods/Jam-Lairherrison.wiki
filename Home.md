@@ -1,24 +1,23 @@
-Bienvenue sur le wiki de **The Shell**, notre mod pour la jam (NeoForge 1.21.1).
+Bienvenue sur le wiki de **The Shell**, un mod réalisé pour la jam (NeoForge 1.21.1).
 
-L'idée : un archipel tropical tout mignon en surface... et des abysses bien flippantes en dessous. Au fond, le noir, la pression et d'étranges créatures règnent.
+Le mod ajoute un archipel tropical en surface et, en dessous, des abysses sombres où règnent la pression et d'étranges créatures.
 
 ![Une station sous-marine du mod](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/station.jpg)
 
 ## Accès à la dimension
-On y va avec la conque : tu souffles dedans et tu atterris sur l'archipel. Tu re-souffles dedans pour revenir là où tu étais.
 
-Au cœur de la mer se situe la zone crépusculaire : au fond on peut accéder aux vraies abysses.
+La conque permet d'atteindre l'archipel : en souffler dedans mène à la dimension, et souffler à nouveau ramène à l'endroit précédent. Au cœur de la mer se trouve la zone crépusculaire, au fond de laquelle s'ouvre l'accès aux abysses.
 
-**Astuce** : en survolant un objet du mod, maintiens **Ctrl** pour lire sa description.
+Maintenir **Ctrl** sur un objet du mod affiche sa description.
 
 ## Les pages
 
 - [[L'archipel|Archipel]] : les biomes, la plage, la jungle, la mangrove
-- [[Mobs]] : toutes les bêtes, où les trouver et ce qu'elles lâchent
+- [[Mobs]] : les créatures, leur emplacement et leurs butins
 - [[Plantes et nourriture|Plantes-et-nourriture]]
-- [[Les abysses|Abysses]] : pression, scaphandre, sous-marin, failles, la dimension des abysses et ses stations
+- [[Les abysses|Abysses]] : pression, scaphandre, sous-marin, failles, dimension des abysses et stations
 - [[Temple de la jungle|Temple-de-la-jungle]] : les épreuves de Notch et la conque
-- [[Station sous-marine|Station-sous-marine]] : tous les blocs industriels et ce qu'ils font
+- [[Station sous-marine|Station-sous-marine]] : les blocs industriels et leur fonctionnement
 - [[Crédits|Credits]]
 
-Le mod est encore en plein dev, si un truc marche pas comme écrit ici c'est sûrement qu'on l'a changé entre temps.
+Le mod est en cours de développement : certaines informations peuvent évoluer.
