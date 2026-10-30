@@ -1,4 +1,4 @@
-Tout un tas de blocs pour construire des stations sous-marines bien rouillées. Presque tout se pose sous l'eau, et la plupart des blocs ont une version rouillée.
+**Notre** mod ajoute tout un tas de blocs pour construire des stations sous-marines bien rouillées. Presque tout se pose sous l'eau, et la plupart des blocs ont une version rouillée.
 
 Pour rouiller un bloc : 8 blocs autour d'un seau d'eau à l'établi, ça en donne 8 rouillés (et tu récupères le seau).
 
@@ -59,3 +59,7 @@ Toutes les lampes s'allument et s'éteignent au clic droit, ou avec une impulsio
 - **[[Caisse métallique et tonneau rouillé|Caisse-et-tonneau]]** : des coffres de 27 places
 - **[[Câbles]]** : ficelle + cuivre. Ils pendent, on peut grimper dedans, et ils font des étincelles de temps en temps
 - **Panneau danger** : tôle + colorants jaune et noir
+
+## Les structures
+
+Dans les abysses, tu peux trouver une station déjà construite. Des parties sont inondées, d'autres non : encore une chance que nous n'avons pas intégré une physique de la pression trop complexe, sinon tu serais déjà mort de sur-pressurisation dans ce stations. En tout cas, on raconte que ceux qui on construit ces stations ne sont jamais reparti des abysses : en même temps on raconte aussi que ces dernières sont bien gardées.
