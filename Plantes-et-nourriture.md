@@ -43,7 +43,7 @@ L'autre plante carnivore. Quand elle est pleine de nectar, tu le récupères ave
 
 ## Le piment à redstone
 
-Une plante qui se cultive comme le blé. Le piment donne de la redstone.
+Une plante tropicale qui se cultive non pas sur de la terre labourée mais sur de l'herbe.... Le piment permet d'obtenir de la redstone.
 
 ## Le crabe
 
