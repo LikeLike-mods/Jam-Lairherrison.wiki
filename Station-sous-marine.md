@@ -1,4 +1,4 @@
-**Notre** mod ajoute tout un tas de blocs pour construire des stations sous-marines bien rouillées. Presque tout se pose sous l'eau, et la plupart des blocs ont une version rouillée.
+Notre mod ajoute tout un tas de blocs pour construire des stations sous-marines bien rouillées. Presque tout se pose sous l'eau, et la plupart des blocs ont une version rouillée.
 
 Pour rouiller un bloc : 8 blocs autour d'un seau d'eau à l'établi, ça en donne 8 rouillés (et tu récupères le seau).
 
