@@ -1,4 +1,4 @@
-Les abysses commencent sous Y=36 au large de l'atoll et descendent jusqu'à -95 à peu près. C'est là que ça devient sérieux.
+Les abysses commencent sous Y=36 au large de l'archipel et descendent jusqu'à -95 à peu près. C'est là que ça devient sérieux.
 
 ![Les bestioles des abysses](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/abysses.jpg)
 
@@ -12,9 +12,9 @@ Sous l'eau, la pression monte par paliers. Le manomètre du casque de scaphandre
 
 | Palier | Où | Ce que ça fait |
 |---|---|---|
-| 1 | atoll, sous Y=36 | tu mines plus lentement |
-| 2 | atoll, sous Y=-4 | nausée et lenteur en plus |
-| 3 | atoll, sous Y=-44 | ½ cœur par seconde, à travers l'armure |
+| 1 | archipel, sous Y=36 | tu mines plus lentement |
+| 2 | archipel, sous Y=-4 | nausée et lenteur en plus |
+| 3 | archipel, sous Y=-44 | ½ cœur par seconde, à travers l'armure |
 | 4 | abysses, au-dessus de Y=40 | 2 cœurs par seconde, faiblesse, grosse lenteur |
 | 5 | abysses, sous Y=40 | 3 cœurs par seconde et le noir complet |
 
@@ -96,7 +96,7 @@ Tout est sous l'eau, sous un plafond de roche. Le fond fait des plaines, des pla
 
 Il y a de la lumière naturelle : lichen lumineux sur les falaises, anémones, corail, bouches des cheminées.
 
-**Dormir** : les lits marchent dans les abysses et dans la cabine du sous-marin (la nuit seulement). La nuit passe quand tout le monde dort, dans le monde normal, l'atoll, les abysses et les sous-marins (ceux du Nether et de l'End ne comptent pas).
+**Dormir** : les lits marchent dans les abysses et dans la cabine du sous-marin (la nuit seulement). La nuit passe quand tout le monde dort, dans le monde normal, l'archipel, les abysses et les sous-marins (ceux du Nether et de l'End ne comptent pas).
 
 - **minerai de kyber** : il brille dans la roche et donne des cristaux de kyber (pioche en fer minimum)
 - **hache au kyber** (3 cristaux de kyber, 1 redstone, 1 lingot de fer) : la même technologie que les sabres laser. Clic droit pour l'allumer. Allumée, casser une bûche fait tomber **tout l'arbre d'un coup** (accroupi : un seul bloc). Elle ne s'use jamais

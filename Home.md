@@ -5,7 +5,7 @@ L'idée : un archipel tropical tout mignon en surface... et des abysses bien fli
 ![Une station sous-marine du mod](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/station.jpg)
 
 ## Accès à la dimension
-On y va avec la conque : tu souffles dedans et tu atterris sur l'atoll. Tu re-souffles dedans pour revenir là où tu étais.
+On y va avec la conque : tu souffles dedans et tu atterris sur l'archipel. Tu re-souffles dedans pour revenir là où tu étais.
 
 Au cœur de la mer se situe la zone crépusculaire : au fond on peut accéder aux vraies abysses.
 
@@ -17,6 +17,7 @@ Au cœur de la mer se situe la zone crépusculaire : au fond on peut accéder au
 - [[Mobs]] : toutes les bêtes, où les trouver et ce qu'elles lâchent
 - [[Plantes et nourriture|Plantes-et-nourriture]]
 - [[Les abysses|Abysses]] : pression, scaphandre, sous-marin, failles, la dimension des abysses et ses stations
+- [[Temple de la jungle|Temple-de-la-jungle]] : les épreuves de Notch et la conque
 - [[Station sous-marine|Station-sous-marine]] : tous les blocs industriels et ce qu'ils font
 - [[Crédits|Credits]]
 
