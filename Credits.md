@@ -12,6 +12,7 @@ Le bruit des vagues vient de l'enregistrement "Ocean Waves on a Tropical Beach" 
 ## Outils
 
  - GeckoLib pour les animations
- - Blockbench pour les modèles.
+ - Blockbench pour les modèles
+ - Paint.NET pour les textures
 
 Une partie du code et ce wiki ont été faits avec l'aide d'une IA (Claude).
