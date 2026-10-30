@@ -13,7 +13,7 @@ Au cœur de la mer se situe la zone crépusculaire : au fond on peut accéder au
 
 ## Les pages
 
-- [[L'archipel|Atoll]] : les biomes, la plage, la jungle, la mangrove
+- [[L'archipel|Archipel]] : les biomes, la plage, la jungle, la mangrove
 - [[Mobs]] : toutes les bêtes, où les trouver et ce qu'elles lâchent
 - [[Plantes et nourriture|Plantes-et-nourriture]]
 - [[Les abysses|Abysses]] : pression, scaphandre, sous-marin, failles, la dimension des abysses et ses stations
