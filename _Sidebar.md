@@ -1,7 +1,7 @@
 **The Shell**
 
 - [[Accueil|Home]]
-- [[L'atoll|Atoll]]
+- [[L'archipel|Archipel]]
 - [[Mobs]]
 - [[Plantes et nourriture|Plantes-et-nourriture]]
 - [[Les abysses|Abysses]]
