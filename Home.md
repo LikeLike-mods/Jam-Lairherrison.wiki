@@ -1,20 +1,19 @@
 Bienvenue sur le wiki de **The Shell**, notre mod pour la jam (NeoForge 1.21.1).
 
-L'idée : un atoll tropical tout mignon en surface... et des abysses bien flippantes en dessous. Plus tu descends, plus c'est noir, plus la pression t'écrase, et plus les bestioles sont bizarres.
+L'idée : un archipel tropical tout mignon en surface... et des abysses bien flippantes en dessous. Au fond, le noir, la pression et d'étranges créatures règnent.
 
 ![Une station sous-marine du mod](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/station.jpg)
 
-## Comment on y va
+## Accès à la dimension
+On y va avec la conque : tu souffles dedans et tu atterris sur l'atoll. Tu re-souffles dedans pour revenir là où tu étais.
 
-On y va avec la conque : tu souffles dedans et tu atterris sur l'atoll. Tu resouffles dedans pour revenir là où tu étais.
-
-Et pour les vraies abysses : au large de l'atoll, nage tout au fond d'une faille.
+Au cœur de la mer se situe la zone crépusculaire : au fond on peut accéder aux vraies abysses.
 
 **Astuce** : en survolant un objet du mod, maintiens **Ctrl** pour lire sa description.
 
 ## Les pages
 
-- [[L'atoll|Atoll]] : les biomes, la plage, la jungle
+- [[L'archipel|Atoll]] : les biomes, la plage, la jungle, la mangrove
 - [[Mobs]] : toutes les bêtes, où les trouver et ce qu'elles lâchent
 - [[Plantes et nourriture|Plantes-et-nourriture]]
 - [[Les abysses|Abysses]] : pression, scaphandre, sous-marin, failles, la dimension des abysses et ses stations
