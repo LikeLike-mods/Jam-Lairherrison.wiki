@@ -4,12 +4,12 @@ Des câbles arrachés qui pendent du plafond.
 
 ## Recette
 
-1 lingot de cuivre en haut et 2 ficelles en dessous, en colonne. Ça donne 3 câbles.
+1 lingot de cuivre en haut et 2 ficelles en dessous, en colonne. La recette donne 3 câbles.
 
 ## Utilisation
 
-- on peut grimper dedans comme une échelle
-- de temps en temps ils font des étincelles avec un petit grésillement
-- empile-les pour faire de longs câbles
+- Ils permettent de grimper comme sur une échelle.
+- De temps en temps, ils font des étincelles avec un petit grésillement.
+- Ils s'empilent pour former de longs câbles.
 
 Retour à la [[station sous-marine|Station-sous-marine]]

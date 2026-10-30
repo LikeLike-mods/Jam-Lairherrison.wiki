@@ -1,6 +1,6 @@
 ![Une cuve seule et trois cuves empilées](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/blocs/cuve.png)
 
-Une grosse cuve en métal, pour la déco des stations.
+Une grosse cuve en métal, qui décore les stations et recharge l'oxygène.
 
 ## Recette
 
@@ -8,9 +8,9 @@ Une grosse cuve en métal, pour la déco des stations.
 
 ## Utilisation
 
-- si tu les empiles, elles se collent en une seule grande cuve (le haut, le milieu et le bas changent de forme)
-- les [[tuyaux|Tuyau]] se branchent dessus
-- elle se pose sous l'eau
-- clic droit dessus : ton scaphandre est rempli d'oxygène à fond, et la bouteille d'oxygène que tu tiens aussi
+- Empilées, les cuves se rejoignent en une seule grande cuve (le haut, le milieu et le bas changent de forme).
+- Les [[tuyaux|Tuyau]] se branchent dessus.
+- Elle se pose sous l'eau.
+- Un clic droit remplit entièrement l'oxygène du scaphandre, ainsi que la bouteille d'oxygène tenue en main.
 
 Retour à la [[station sous-marine|Station-sous-marine]]

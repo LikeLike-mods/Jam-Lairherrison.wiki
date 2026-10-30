@@ -4,11 +4,11 @@ Une grille avec un ventilateur qui tourne.
 
 ## Recette
 
-4 barreaux de fer en croix autour d'une tôle d'acier. Ça donne 2 grilles.
+4 barreaux de fer en croix autour d'une tôle d'acier. La recette donne 2 grilles.
 
 ## Utilisation
 
-- sous l'eau elle souffle des bulles. Si tu nages au-dessus (jusqu'à 6 blocs), les bulles te poussent vers le haut comme un ascenseur. Pas besoin de la brancher pour ça
-- branchée à une [[pompe à air|Pompe-à-air]] allumée par des [[tuyaux|Tuyau]], elle fait respirer les joueurs sous l'eau à 4 blocs autour d'elle
+- Sous l'eau, elle souffle des bulles. Un joueur qui nage au-dessus (jusqu'à 6 blocs) est poussé vers le haut comme dans un ascenseur, sans qu'elle soit branchée.
+- Branchée par des [[tuyaux|Tuyau]] à une [[pompe à air|Pompe-à-air]] allumée, elle permet de respirer sous l'eau dans un rayon de 4 blocs.
 
 Retour à la [[station sous-marine|Station-sous-marine]]
