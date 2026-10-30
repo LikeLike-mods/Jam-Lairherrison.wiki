@@ -1,6 +1,6 @@
 Le temple de la jungle du jeu de base est remplacé par le nôtre. C'est là que tu trouves la conque, au tout fond.
 
-## Les épreuves de Notch
+# Les épreuves de Notch
 
 Il y a trois autels de Notch, un par étage : le facile au rez-de-chaussée, le moyen au premier, le difficile au deuxième. Il faut les faire dans l'ordre.
 
@@ -17,3 +17,7 @@ Tant que les trois autels ne sont pas réussis, tu peux rien casser ni poser dan
 Au fond, la conque t'attend sur un piédestal. Prendre un objet sur un piédestal envoie un signal de redstone, comme un coffre piégé. Regarde bien derrière avant de te servir.
 
 Tu peux fabriquer ton propre piédestal pour exposer tes objets : un lingot d'or posé sur des briques de pierre (une au milieu, trois en bas). Clic droit avec un objet pour le poser dessus, clic droit main vide pour le reprendre.
+
+
+# Le Grand Temple
+
