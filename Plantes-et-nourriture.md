@@ -41,7 +41,7 @@ Une plante carnivore. Si tu marches dedans elle se referme sur toi avec un gros 
 
 L'autre plante carnivore. Quand elle est pleine de nectar, tu le récupères avec une fiole vide. Le nectar se boit comme du miel et donne un **super saut** pendant 30 secondes.
 
-## Le piment à redstone (par LikeLike)
+## Le piment à redstone
 
 Une plante qui se cultive comme le blé. Le piment donne de la redstone.
 
