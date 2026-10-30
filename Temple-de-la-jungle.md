@@ -20,3 +20,5 @@ Il est possible de fabriquer son propre piédestal pour exposer des objets : un 
 
 
 # Le Grand Temple
+
+Le Grand Temple est quasiment identique au Temple de Notch sauf qu'il ne possède pas de question mais plus de monstres.
