@@ -111,6 +111,6 @@ Il y a de la lumière naturelle : lichen lumineux sur les falaises, anémones, c
 
 ## Les minerais des abysses
 
-En plus du **minerai de kyber** (il brille, pioche en fer), tous les minerais du jeu existent en version abysses, dans la roche du fond, des plateaux, des pics et du plafond : charbon, fer, cuivre, or, redstone, lapis, diamant (tout au fond) et émeraude. Ils donnent la même chose que les minerais normaux et se cuisent au four.
+En plus du **minerai de kyber** (il brille, pioche en diamant), tous les minerais du jeu existent en version abysses, dans la roche du fond, des plateaux, des pics et du plafond : charbon, fer, cuivre, or, redstone, lapis, diamant (tout au fond) et émeraude. Ils donnent la même chose que les minerais normaux et se cuisent au four.
 
 Le **cristal de kyber** sert au **sabre laser** (kyber, redstone et lingot de fer en colonne à l'établi), aux kits d'amélioration du sous-marin, et recharge le sous-marin à fond.
