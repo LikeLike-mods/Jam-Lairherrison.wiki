@@ -28,7 +28,7 @@ La baudroie et le poisson-dragon peuvent lâcher leur crâne.
 - Un crâne et 8 écailles des abysses (lâchées par le grandgousier) donnent à l'établi le **crâne vivant**, avec sa lumière.
 - Le crâne vivant se porte sur la tête : il éclaire les alentours, projette un faisceau là où le joueur regarde, et l'air s'épuise deux fois moins vite sous l'eau.
 
-À la table de forgeron, le crâne vivant se fusionne avec un casque en diamant, en netherite ou avec le casque de scaphandre. Les enchantements et la protection du casque sont conservés, avec l'éclairage en plus.
+À la table de forgeron, le crâne vivant se fusionne avec un casque en fer, en diamant, en netherite ou avec le casque de scaphandre. Les enchantements et la protection du casque sont conservés, avec l'éclairage en plus. Un casque de diamant fusionné peut aussi être amélioré en netherite avec un lingot de netherite et le modèle d'amélioration habituel.
 
 ## Le scaphandre
 
