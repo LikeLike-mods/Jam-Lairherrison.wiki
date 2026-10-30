@@ -10,6 +10,8 @@ On y va avec la conque : tu souffles dedans et tu atterris sur l'atoll. Tu resou
 
 Et pour les vraies abysses : au large de l'atoll, nage tout au fond d'une faille.
 
+**Astuce** : en survolant un objet du mod, maintiens **Ctrl** pour lire sa description.
+
 ## Les pages
 
 - [[L'atoll|Atoll]] : les biomes, la plage, la jungle

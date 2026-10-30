@@ -12,9 +12,9 @@ Elles pendent sous les feuilles de palmier et tombent quand il n'y a plus de feu
 
 ![Le bananier et le palmier dattier](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/arbres.jpg)
 
-Il pousse dans la jungle : un tronc fin, de grandes feuilles qui retombent et des régimes de bananes en dessous. Casse un régime pour avoir 3 à 5 bananes (plus avec Fortune). Si tu coupes les feuilles au-dessus, le régime tombe tout seul.
+Il pousse dans la jungle : un tronc fin, de grandes feuilles qui retombent et des régimes de bananes en dessous. Le régime **pousse avec le temps** : un bouton de fleur violet, des petites bananes vertes, un gros régime vert, puis jaune. **Clic droit sur un régime jaune** : 3 à 5 bananes, et il repart du bouton. Casser un régime pas mûr ne donne rien. Si tu coupes les feuilles au-dessus, le régime tombe.
 
-- **banane** : se mange telle quelle
+- **banane** : se mange telle quelle, et il te reste **la peau**. Pose-la par terre : qui marche dessus glisse, *zwouip*, et se retrouve sur le dos avec des étoiles qui tournent (espace pour se relever). Les mobs aussi ! Accroupi, on passe sans glisser
 - **pain à la banane** : 2 bananes + blé + sucre, ça cale bien
 - **chips de banane** : une banane au four, au fumoir ou au feu de camp, ça se mange vite
 - le **tronc de bananier** donne 3 ficelles à l'établi

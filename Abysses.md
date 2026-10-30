@@ -38,23 +38,32 @@ Une armure en cuivre, aussi solide que le fer, qui se répare au cuivre.
 
 | Pièce | Recette | Ce que ça fait |
 |---|---|---|
-| Casque de scaphandre | 5 lingots de cuivre + 1 verre | une bouteille d'oxygène d'environ 4 minutes (jauge O2 à côté du manomètre). Elle se remplit dès que tu as la tête hors de l'eau, dans une station, dans le sous-marin ou au-dessus d'une grille d'aération |
+| Casque de scaphandre | 5 lingots de cuivre + 1 verre | une réserve d'oxygène d'environ 4 minutes (jauge O2 à côté du manomètre). Elle se remplit tout doucement la tête hors de l'eau (3 minutes pour le plein), vite au-dessus d'une grille d'aération ou aux commandes du sous-marin, et d'un coup avec une [[cuve|Cuve]] |
 | Combinaison | 7 lingots de cuivre + 1 cuir | |
 | Jambières | 3 lingots de cuivre + 4 cuirs | |
 | Bottes de plongée | 2 lingots de cuivre + 2 lingots de fer | elles sortent de l'établi sans lest. Dans l'inventaire, clic droit dessus avec un lingot de fer pour les lester : tu coules et tu marches au fond (tu peux quand même sauter d'un bloc). Touche **G** sous l'eau : tu lâches le lingot et tu remontes |
 
 Les 4 pièces ensemble : plus aucune pression.
 
+**La bouteille d'oxygène** (1 lingot de cuivre, 1 verre, 5 lingots de fer) : 4 charges d'une minute. Clic droit pour en utiliser une. Elle se remplit à une [[cuve|Cuve]].
+
+**La cuve** : clic droit dessus remplit le scaphandre à fond, et la bouteille que tu tiens. Elle marche partout, pose-en une à ta base.
+
 ## Le sous-marin
 
 7 lingots de fer, 1 verre blindé et 1 bloc de cuivre. Tu le poses sur l'eau comme un bateau.
 
-**Clic droit dessus : tu entres dans la cabine.** Chaque sous-marin a la sienne (établi, four, caisses, table, salle des machines). Ce que tu y ranges reste dedans. Les hublots montrent la mer autour du sous-marin : eau claire près de la surface, eau sombre au fond, noir et lueurs dans les abysses.
+**Clic droit dessus : tu es aux commandes.** Shift : tu sors dehors.
 
-- l'**échelle au fond** monte aux commandes. **Shift + clic droit** sur le sous-marin t'y met directement
-- la **trappe dans le sol** à l'avant : tu sautes dedans et tu ressors dans l'eau à côté
-- **shift aux commandes** : tu retournes dans la cabine
-- un seul pilote à la fois
+- **Ctrl** aux commandes : tu regardes autour de toi sans tourner le sous-marin. En le lâchant, il se remet dans l'axe de ton regard
+- le **bouton jaune** sur la petite console à droite du siège : tu descends dans **la cabine**
+- un seul pilote à la fois. Si quelqu'un pilote déjà, clic droit sur le sous-marin t'emmène dans la cabine
+
+**La cabine** : chaque sous-marin a la sienne, plus grande à l'intérieur (établi, four, caisses, table, salle des machines). Ce que tu y ranges reste dedans. Par les hublots tu vois **le vrai paysage** autour du sous-marin, avec des poissons.
+
+- l'**échelle au fond** monte aux commandes, la **trappe dans le sol** te fait ressortir dans l'eau à côté
+- la **[[cuve|Cuve]]** remplit ton oxygène, la **[[console|Console-de-contrôle]]** donne la batterie, la hauteur et la faille la plus proche
+- le **lit** marche : le sous-marin peut devenir ta base
 
 Aux commandes tu es dans la bulle de verre, avec le tableau de bord et le manche. Il avance là où tu regardes, ZQSD comme à pied. Les poissons ne peuvent pas te toucher, la pression ne fait rien, et ses phares éclairent loin devant. Depuis les commandes tu ne peux pas casser ni poser de blocs.
 
@@ -62,11 +71,13 @@ Aux commandes tu es dans la bulle de verre, avec le tableau de bord et le manche
 
 **Les améliorations** : à l'établi, des kits fer, puis diamant, puis netherite (il faut du kyber pour les deux derniers). Clic droit sur le sous-marin avec le kit. Chaque niveau ajoute une pièce à la cabine sans rien effacer, et le rend plus rapide :
 
-| Kit | Recette | Nouvelle pièce |
-|---|---|---|
-| Fer | 4 lingots de fer, 4 tôles, 1 bloc de redstone | des couchettes |
-| Diamant | 4 diamants, 4 tôles, 1 cristal de kyber | un atelier et de la place pour ranger |
-| Netherite | 4 diamants, 4 cristaux de kyber, 1 lingot de netherite | un observatoire, et un **sonar** dans le cockpit qui montre la faille la plus proche |
+| Kit | Recette | Nouvelle pièce | Le sous-marin dehors |
+|---|---|---|---|
+| Fer | 4 lingots de fer, 4 tôles, 1 bloc de redstone | des couchettes | des bandes de blindage et un éperon |
+| Diamant | 4 diamants, 4 tôles, 1 cristal de kyber | un atelier et de la place pour ranger | des ailerons à pointe de diamant et des propulseurs aux tuyères bleues |
+| Netherite | 4 diamants, 4 cristaux de kyber, 1 lingot de netherite | un observatoire, et un **sonar** dans le cockpit qui montre la faille la plus proche | une crête, un dôme de sonar violet et un carénage autour de l'hélice |
+
+**Le casser** : il faut le frapper **accroupi**. L'objet garde ses améliorations, sa batterie et sa cabine (tu la retrouves en le reposant). Les explosions ne lui font rien, ni à la cabine. On ne peut pas poser un sous-marin dans une cabine.
 
 ## Les failles
 
@@ -85,7 +96,10 @@ Tout est sous l'eau, sous un plafond de roche. Le fond fait des plaines, des pla
 
 Il y a de la lumière naturelle : lichen lumineux sur les falaises, anémones, corail, bouches des cheminées.
 
+**Dormir** : les lits marchent dans les abysses et dans la cabine du sous-marin (la nuit seulement). La nuit passe quand tout le monde dort, dans le monde normal, l'atoll, les abysses et les sous-marins (ceux du Nether et de l'End ne comptent pas).
+
 - **minerai de kyber** : il brille dans la roche et donne des cristaux de kyber (pioche en fer minimum)
+- **hache au kyber** (3 cristaux de kyber, 1 redstone, 1 lingot de fer) : la même technologie que les sabres laser. Clic droit pour l'allumer. Allumée, casser une bûche fait tomber **tout l'arbre d'un coup** (accroupi : un seul bloc). Elle ne s'use jamais
 - **nodule de manganèse** : se fond en pépites de fer
 
 ## Les bâtiments des abysses
