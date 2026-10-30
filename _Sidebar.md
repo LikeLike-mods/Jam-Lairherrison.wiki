@@ -27,6 +27,8 @@
 
 **Blocs**
 
+- [[Types de bois]]
+
 - L'air
   - [[Pompe à air|Pompe-à-air]]
   - [[Grille d'aération|Grille-d'aération]]
