@@ -2,49 +2,45 @@
 
 ## La noix de coco
 
-Elles pendent sous les feuilles de palmier et tombent quand il n'y a plus de feuilles au-dessus. Tu peux aussi les poser par terre ou les accrocher sous des feuilles.
+Les noix de coco pendent sous les feuilles de palmier et tombent lorsqu'il n'y a plus de feuilles au-dessus. Elles peuvent aussi être posées au sol ou accrochées sous des feuilles.
 
-- un coup de hache sur une noix posée par terre : elle s'ouvre en deux demi-noix
-- la demi-noix se mange et se boit, et le lait **soigne le poison** (pratique avec les grenouilles et les méduses)
-- il reste une coque vide, qui donne un bol à l'établi, brûle dans le four et se composte
+- Un coup de hache sur une noix posée au sol l'ouvre en deux demi-noix.
+- La demi-noix se mange et se boit, et le lait **soigne le poison** (utile contre les grenouilles et les méduses).
+- Il reste une coque vide, qui donne un bol à l'établi, brûle dans le four et se composte.
 
 ## Le bananier
 
 ![Le bananier et le palmier dattier](https://raw.githubusercontent.com/wiki/LikeLike-mods/Jam-Lairherrison/images/arbres.jpg)
 
-Il pousse dans la jungle : un tronc fin, de grandes feuilles qui retombent et des régimes de bananes en dessous. Le régime **pousse avec le temps** : un bouton de fleur violet, des petites bananes vertes, un gros régime vert, puis jaune. **Clic droit sur un régime jaune** : 3 à 5 bananes, et il repart du bouton. Casser un régime pas mûr ne donne rien. Si tu coupes les feuilles au-dessus, le régime tombe.
+Le bananier pousse dans la jungle : tronc fin, grandes feuilles retombantes et régimes de bananes en dessous. Le régime **pousse avec le temps** : bouton de fleur violet, petites bananes vertes, gros régime vert, puis jaune. Un **clic droit sur un régime jaune** donne 3 à 5 bananes, et le régime repart du bouton. Casser un régime pas mûr ne donne rien. Si les feuilles au-dessus sont coupées, le régime tombe.
 
-- **banane** : se mange telle quelle, et il te reste **la peau**. Pose-la par terre : qui marche dessus glisse, *zwouip*, et se retrouve sur le dos avec des étoiles qui tournent (espace pour se relever). Les mobs aussi ! Accroupi, on passe sans glisser
-- **pain à la banane** : 2 bananes + blé + sucre, ça cale bien
-- **chips de banane** : une banane au four, au fumoir ou au feu de camp, ça se mange vite
-- le **tronc de bananier** donne 3 ficelles à l'établi
+- **Banane** : se mange telle quelle et laisse **une peau**. Posée au sol, elle fait glisser quiconque marche dessus (*zwouip*) : le joueur se retrouve sur le dos, avec des étoiles qui tournent (espace pour se relever). Les créatures glissent aussi. Un joueur accroupi passe sans glisser.
+- **Pain à la banane** : 2 bananes, du blé et du sucre.
+- **Chips de banane** : une banane cuite au four, au fumoir ou au feu de camp.
+- Le **tronc de bananier** donne 3 ficelles à l'établi.
 
 ## Le palmier dattier
 
-Il pousse sur la plage : grand tronc droit, couronne de palmes et grappes de dattes qui pendent dessous (3 à 6 dattes par grappe).
+Le palmier dattier pousse sur la plage : grand tronc droit, couronne de palmes et grappes de dattes en dessous (3 à 6 dattes par grappe).
 
-- **dattes** : petites, ça se mange vite
-- **sirop de dattes** : 3 dattes + une fiole, ça se boit comme le miel et ça donne de la **vitesse** pendant 15 secondes
-- la **bûche de palmier dattier** donne 4 planches de palmier
+- **Dattes** : se mangent rapidement.
+- **Sirop de dattes** : 3 dattes et une fiole. Se boit comme le miel et donne de la **vitesse** pendant 15 secondes.
+- La **bûche de palmier dattier** donne 4 planches de palmier.
 
 Les pousses des deux arbres se replantent et se mettent en pot.
 
 ## Les fleurs
 
-Hibiscus, oiseau de paradis, frangipanier, lys d'ombre, orchidée tropicale et fleur de jade. Elles poussent sur la terre mais aussi sur le sable.
+Hibiscus, oiseau de paradis, frangipanier, lys d'ombre, orchidée tropicale et fleur de jade. Elles poussent sur la terre comme sur le sable.
 
 ## La dionée
 
-Une plante carnivore. Si tu marches dedans elle se referme sur toi avec un gros clac : ça fait mal et tu restes coincé un moment. En étant accroupi tu passes sans te faire croquer.
+Plante carnivore. Un joueur qui marche dedans est happé : la plante se referme avec un claquement, inflige des dégâts et immobilise un moment. Un joueur accroupi passe sans être attaqué.
 
 ## La sarracénie
 
-L'autre plante carnivore. Quand elle est pleine de nectar, tu le récupères avec une fiole vide. Le nectar se boit comme du miel et donne un **super saut** pendant 30 secondes.
+Seconde plante carnivore. Lorsqu'elle est pleine de nectar, celui-ci se récupère avec une fiole vide. Il se boit comme du miel et donne un **super saut** pendant 30 secondes.
 
 ## Le piment à redstone
 
-Une plante tropicale qui se cultive non pas sur de la terre labourée mais sur de l'herbe.... Le piment permet d'obtenir de la redstone.
-
-## Le crabe
-
-Le crabe cru se cuit au four, au fumoir ou au feu de camp.
+Plante tropicale qui se cultive sur de l'herbe plutôt que sur de la terre labourée. Elle donne de la redstone.
