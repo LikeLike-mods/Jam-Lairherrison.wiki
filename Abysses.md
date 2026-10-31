@@ -104,6 +104,14 @@ Une lumière naturelle existe : lichen lumineux sur les falaises, anémones, cor
 - **Durabilité des outils en kyber** : sabres, hache et faucille ont **4000 points de durabilité** et ne peuvent pas être réparés (ni à l'enclume, ni à la meule, ni par enchantement). Chaque coup ou bloc cassé en consomme un, et un arbre abattu en consomme environ la moitié du nombre de bûches. À 0, la lame **s'éteint toute seule** et ne se rallume plus. Un **clic droit dans l'inventaire avec un cristal de kyber** sur l'outil rend **750 points**.
 - **Nodule de manganèse** : fond en pépites de fer.
 
+## Les enchantements
+
+Quatre enchantements propres au mod existent : **Rallonge** (grappin, niveaux I à III) ajoute 16 blocs de portée par niveau, **Treuil** (grappin, I à III) augmente la vitesse de traction de 0,25 par niveau, **Résonance** (outils en kyber, I à III) ajoute 250 points de durabilité à chaque recharge par cristal, et **Grande réserve** (bouteille d'oxygène, I et II) augmente de 25 % par niveau l'air donné par chaque charge.
+
+Les outils en kyber acceptent aussi les enchantements du jeu qui concernent les armes (tranchant, châtiment, fléau des arthropodes, recul, aspect du feu, butin, affûtage, solidité), et l'efficacité pour la hache, mais pas le raccommodage. Le grappin et la bouteille d'oxygène acceptent la solidité, et le casque des abysses comme le scaphandre acceptent les enchantements d'armure.
+
+**Table d'enchantement au kyber** : un cristal de kyber peut remplacer le lapis-lazuli. La table propose alors tous les enchantements, raccommodage compris mais sans les malédictions, et ceux qui tombent à leur niveau maximum montent d'un niveau au-dessus (protection V, par exemple).
+
 ## Les bâtiments des abysses
 
 - **Les stations** : des couloirs (dont des couloirs en verre) et de nombreuses pièces : dortoir, chambres, salon avec baie vitrée, cantine, infirmerie, atelier, laboratoire avec aquariums, réacteur, serre, réserve. Chaque pièce existe neuve ou délabrée (rouillée, trouée, inondée, envahie par la vase et les algues). Les caisses contiennent du matériel, de la nourriture et parfois du kyber.
