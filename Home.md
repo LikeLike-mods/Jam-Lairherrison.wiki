@@ -6,7 +6,7 @@ Le mod ajoute un archipel tropical en surface et, en dessous, des abysses sombre
 
 ## Accès à la dimension
 
-La conque permet d'atteindre l'archipel : en souffler dedans mène à la dimension, et souffler à nouveau ramène à l'endroit précédent. La conque a 20 utilisations : chaque souffle, à l'aller comme au retour, en consomme une. Celle du temple n'en a plus qu'une. Un clic droit dans l'inventaire avec un cristal de kyber sur la conque lui rend 5 utilisations. Vide, elle ne fonctionne plus.
+La conque permet d'atteindre l'archipel : en souffler dedans mène à la dimension, et souffler à nouveau ramène à l'endroit précédent. La conque a 20 utilisations : chaque souffle, à l'aller comme au retour, en consomme une. Celle du temple n'en a que deux, de quoi faire l'aller et le retour. Un clic droit dans l'inventaire avec un cristal de kyber sur la conque lui rend 5 utilisations. Vide, elle ne fonctionne plus.
 
 Au cœur de la mer se trouve la zone crépusculaire, au fond de laquelle s'ouvre l'accès aux abysses.
 
