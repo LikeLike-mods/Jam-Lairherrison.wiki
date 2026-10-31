@@ -20,3 +20,5 @@ Il est possible de fabriquer son propre piédestal pour exposer des objets : un 
 
 
 # Temple pillé
+
+C'est malheuresement un temple qui a été trouvé. Peut être reste-t-il des choses ?
