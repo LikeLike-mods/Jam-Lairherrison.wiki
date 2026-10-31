@@ -43,4 +43,4 @@ Seconde plante carnivore. Lorsqu'elle est pleine de nectar, celui-ci se récupè
 
 ## Le piment à redstone
 
-Plante tropicale qui se cultive sur de l'herbe plutôt que sur de la terre labourée. Elle donne de la redstone.
+Plante tropicale qui se cultive sur de l'herbe plutôt que sur de la terre labourée. Elle donne de la redstone. On en trouve aussi à l'état sauvage, par petits groupes, dans l'herbe de la jungle des îles.

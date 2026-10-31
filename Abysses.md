@@ -99,8 +99,9 @@ Une lumière naturelle existe : lichen lumineux sur les falaises, anémones, cor
 **Dormir** : les lits fonctionnent dans les abysses et dans la cabine du sous-marin (la nuit uniquement). La nuit passe quand tous les joueurs dorment, dans le monde normal, l'archipel, les abysses et les sous-marins (le Nether et l'End ne comptent pas).
 
 - **Minerai de kyber** : il brille dans la roche et donne des cristaux de kyber. Il est rare, se trouve en profondeur (sous Y=-30) et demande une pioche en diamant.
-- **Sabre laser** : 2 cristaux de kyber et 1 lingot de netherite en colonne à l'établi.
-- **Hache au kyber** : 3 cristaux de kyber, 1 lingot de netherite et 1 lingot de fer. Même technologie que les sabres laser : un clic droit l'allume, et allumée, casser une bûche abat **tout l'arbre d'un coup** (accroupi : un seul bloc). Un Shift + clic droit la transforme en **faucille au kyber**, et inversement. Elle ne s'use jamais.
+- **Sabre laser** : 4 cristaux de kyber et 1 lingot de netherite, disposés en croix autour du lingot, à l'établi.
+- **Hache au kyber** : 4 cristaux de kyber, 2 lingots de netherite et 1 lingot de fer. Même technologie que les sabres laser : un clic droit l'allume, et allumée, casser une bûche abat **tout l'arbre d'un coup** (accroupi : un seul bloc). Un Shift + clic droit la transforme en **faucille au kyber**, et inversement.
+- **Durabilité des outils en kyber** : sabres, hache et faucille ont **4000 points de durabilité** et ne peuvent pas être réparés (ni à l'enclume, ni à la meule, ni par enchantement). Chaque coup ou bloc cassé en consomme un, et un arbre abattu en consomme environ la moitié du nombre de bûches. À 0, la lame **s'éteint toute seule** et ne se rallume plus. Un **clic droit dans l'inventaire avec un cristal de kyber** sur l'outil rend **750 points**.
 - **Nodule de manganèse** : fond en pépites de fer.
 
 ## Les bâtiments des abysses
