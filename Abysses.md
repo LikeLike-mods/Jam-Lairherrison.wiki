@@ -62,7 +62,7 @@ Un **clic droit** met aux commandes, et **Shift** fait sortir.
 **La cabine** : chaque sous-marin a la sienne, plus grande à l'intérieur (établi, four, caisses, table, salle des machines). Ce qui y est rangé y reste. Les hublots montrent **le paysage réel** autour du sous-marin, poissons compris.
 
 - L'**échelle au fond** monte aux commandes, et la **trappe dans le sol** fait ressortir dans l'eau à côté.
-- La **[[cuve|Cuve]]** remplit l'oxygène, et la **[[console|Console-de-contrôle]]** indique la batterie, la hauteur et la faille la plus proche.
+- La **[[cuve|Cuve]]** remplit l'oxygène, et la **[[console|Console-de-contrôle]]** indique la batterie et la faille la plus proche.
 - Le **lit** fonctionne : le sous-marin peut servir de base.
 
 Aux commandes, le pilote est dans la bulle de verre, avec le tableau de bord et le manche. Le sous-marin avance là où le joueur regarde, avec ZQSD comme à pied. Les poissons ne peuvent pas toucher le pilote, la pression est sans effet, et les phares éclairent loin devant. Casser ou poser des blocs est impossible depuis les commandes.
