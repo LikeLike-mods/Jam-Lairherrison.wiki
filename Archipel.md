@@ -15,3 +15,14 @@ Chaque zone dispose de ses propres sons d'ambiance : le bruit des vagues sur la 
 ## Les bouteilles échouées
 
 Des bouteilles couchées se trouvent dans le sable des plages. Un clic droit à mains vides permet de récupérer leur contenu, visible à travers le verre. Elles peuvent aussi être ramassées, puis posées debout ou couchées en décoration.
+
+## Les mues de titanoboa
+
+Des mues de titanoboa, un bloc décoratif très plat, traînent au sol dans la mangrove, en traînées de 3 à 7 blocs.
+
+## Compatibilité avec les shaders
+
+Le mod fonctionne avec Sodium et Iris. Dans la dimension de l'archipel, les vagues de l'océan sont ajoutées aux shaders, ainsi que les couleurs du ciel et de l'horizon avec un pack de shaders. Les réglages sont dans le fichier de configuration du client :
+
+- **waves.enabled** (activé par défaut), **amplitude** (0,28, de 0 à 0,65), **foamStrength** (0,85, de 0 à 1), **shoreMapSize** (256, de 128 à 512) et **columnsPerTick** (1024, de 128 à 4096).
+- **shaderpack.enabled** (activé par défaut), **skyStrength** (1,0, de 0 à 1) et **orangeHeight** (0,5, de 0 à 1).

@@ -34,3 +34,16 @@ La pince de crabe donne +10 de portée pour casser et poser des blocs tant qu'el
 Dans la dimension des abysses, les créatures apparaissent à proximité du joueur, qui en croise donc toujours quelques-unes.
 
 Toutes les créatures ont leurs propres sons (cris, douleur, mort), accompagnés de sous-titres.
+
+## Dans la mangrove
+
+| Mob | Butin | À savoir |
+|---|---|---|
+| Purussaurus | viande de purussaurus (3 à 5), écaille de purussaurus (2 à 4), os | hostile, 120 points de vie et 14 de dégâts. Il siffle d'abord pour menacer, puis mord à près de 7 blocs. Sa morsure sur une proie dans l'eau a 40 % de chances de déclencher une roulade mortelle (trois coups supplémentaires). Il ne se noie jamais et se déplace à terre comme dans l'eau |
+| Titanoboa | viande de titanoboa (2 à 4), peau de titanoboa (1 à 2) | hostile, 100 points de vie et 10 de dégâts. Sa morsure ralentit (Lenteur II pendant 3 secondes). Il ne se noie jamais et se déplace à terre comme dans l'eau |
+| Libellule | | inoffensive, vole près du sol |
+| Luciole | | inoffensive, vole près du sol, plus nombreuse la nuit |
+
+La viande de purussaurus rend 4 de nourriture crue et 8 cuite (au four, au fumoir ou au feu de camp). La viande de titanoboa rend 3. Les écailles de purussaurus et les peaux de titanoboa servent au scaphandre renforcé.
+
+Le purussaurus et le titanoboa sont rares : il n'en apparaît qu'un seul à la fois dans un rayon de 48 blocs.

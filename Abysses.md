@@ -98,9 +98,10 @@ Une lumière naturelle existe : lichen lumineux sur les falaises, anémones, cor
 
 **Dormir** : les lits fonctionnent dans les abysses et dans la cabine du sous-marin (la nuit uniquement). La nuit passe quand tous les joueurs dorment, dans le monde normal, l'archipel, les abysses et les sous-marins (le Nether et l'End ne comptent pas).
 
-- **Minerai de kyber** : il brille dans la roche et donne des cristaux de kyber. Il est rare, se trouve en profondeur (sous Y=-30) et demande une pioche en netherite.
-- **Sabre laser** : 4 cristaux de kyber et 1 lingot de netherite, disposés en croix autour du lingot, à l'établi.
-- **Hache au kyber** : 4 cristaux de kyber, 2 lingots de netherite et 1 lingot de fer. Même technologie que les sabres laser : un clic droit l'allume, et allumée, casser une bûche abat **tout l'arbre d'un coup** (accroupi : un seul bloc). Un Shift + clic droit la transforme en **faucille au kyber**, et inversement.
+- **Minerais de kyber** : trois minerais donnent chacun un cristal différent (ou le minerai lui-même avec Toucher de soie, la Chance s'appliquant). Le **minerai de kyber de lumière** donne le cristal de lumière : il remplace la pierre brune près de la surface, dans la jungle de palmiers, sur la plage tropicale et dans la mangrove. Le **minerai de kyber d'obscurité violet** donne le cristal d'obscurité violet : il se trouve dans les plaines abyssales, le récif lumineux et les champs hydrothermaux entre Y -62 et -30, avec des veines plus riches dans la fosse (sous Y -45). Le **minerai de kyber d'obscurité blanc** donne le cristal d'obscurité blanc : il se trouve dans la roche grise de la zone abyssale, entre Y -127 et -44. Dans l'état actuel du jeu, les trois demandent une pioche en netherite (ou le sabre pur en forme de pioche).
+- **Cristal de kyber pur** : un cœur de léviathan (butin du léviathan), un cristal d'obscurité (blanc ou violet) et un cristal de lumière, sans forme à l'établi.
+- **Sabres laser** : un sabre de lumière, un sabre d'obscurité (blanc ou violet, selon le cristal) et un sabre pur. Pour chaque sabre, le cristal se place en haut au centre, avec du fer, de la redstone et du fer sur la ligne du milieu, et un lingot de fer en bas au centre. Un clic droit allume ou éteint la lame, et Shift + clic droit change de forme : épée (8 de dégâts), faucille (6) ou marteau (12).
+- **Sabre pur** : le cristal pur en haut au centre, un diamant de chaque côté, fer, lingot de netherite et fer sur la ligne du milieu, et un lingot de fer en bas. Il a deux formes, pioche et hache, qu'on change par Shift + clic droit. Allumé en pioche, il mine en 3×3 (accroupi : un seul bloc), et allumé en hache il abat un arbre entier (accroupi : un seul bloc).
 - **Durabilité des outils en kyber** : sabres, hache et faucille ont **4000 points de durabilité** et ne peuvent pas être réparés (ni à l'enclume, ni à la meule, ni par enchantement). Chaque coup ou bloc cassé en consomme un, et un arbre abattu en consomme environ la moitié du nombre de bûches. À 0, la lame **s'éteint toute seule** et ne se rallume plus. Un **clic droit dans l'inventaire avec un cristal de kyber** sur l'outil rend **750 points**.
 - **Nodule de manganèse** : fond en pépites de fer.
 
@@ -121,6 +122,6 @@ Les outils en kyber acceptent aussi les enchantements du jeu qui concernent les 
 
 ## Les minerais des abysses
 
-En plus du **minerai de kyber**, tous les minerais du jeu existent en version abysses, dans la roche du fond, des plateaux, des pics et du plafond : charbon, fer, cuivre, or, redstone, lapis, diamant (tout au fond) et émeraude. Ils donnent les mêmes ressources que les minerais normaux et se cuisent au four.
+En plus des **minerais de kyber**, tous les minerais du jeu existent en version abysses, dans la roche du fond, des plateaux, des pics et du plafond : charbon, fer, cuivre, or, redstone, lapis, diamant (tout au fond) et émeraude. Ils donnent les mêmes ressources que les minerais normaux et se cuisent au four.
 
-Le **cristal de kyber** sert au sabre laser, à la hache, aux kits d'amélioration du sous-marin, et recharge entièrement la batterie du sous-marin.
+Les **cristaux de kyber** servent aux sabres laser, aux kits d'amélioration du sous-marin et à la table d'enchantement, rechargent la conque (5 utilisations) et les outils en kyber, et rechargent entièrement la batterie du sous-marin.

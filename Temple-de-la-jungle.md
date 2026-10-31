@@ -22,3 +22,9 @@ Il est possible de fabriquer son propre piédestal pour exposer des objets : un 
 # Temple pillé
 
 C'est malheuresement un temple qui a été trouvé. Peut être reste-t-il des choses ?
+
+## Les deux versions
+
+Deux versions du temple sont tirées au sort : celle des épreuves de Notch, décrite ci-dessus, et un temple pillé, sans autel. Dans un temple sans autel, aucun bloc ne peut être cassé ni posé tant qu'une conque n'a pas été ramassée à l'intérieur.
+
+Entrer dans un temple de la jungle donne le succès « Vieux Temple ».
