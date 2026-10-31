@@ -19,12 +19,4 @@ La conque repose sur un piédestal, au fond du temple. Prendre un objet sur un p
 Il est possible de fabriquer son propre piédestal pour exposer des objets : un lingot d'or sur des briques de pierre (une au milieu, trois en bas). Un clic droit avec un objet le pose dessus, et un clic droit à mains vides le reprend.
 
 
-
-
-Le Grand Temple est quasiment identique au Temple de Notch sauf qu'il ne possède pas les épreuves de Notch et il y a plus de monstres.
-
-## Les variantes
-
-Le temple existe en trois versions, tirées au sort à la génération : une version **sèche** (peu de pierre moussue et peu de lianes), une version **normale**, et une version **envahie**, couverte de pierre moussue, de lianes, d'herbe, de fougères et de mousse.
-
-Trois coffres contiennent un peu de butin (fer, pain, flèches, os, or, ficelle, redstone, parfois une émeraude) sur le chemin vers la salle du trésor, près de chaque autel.
+# Temple pillé
