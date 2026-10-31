@@ -14,7 +14,7 @@ Les noix de coco pendent sous les feuilles de palmier et tombent lorsqu'il n'y a
 
 Le bananier pousse dans la jungle : tronc fin, grandes feuilles retombantes et régimes de bananes en dessous. Le régime **pousse avec le temps** : bouton de fleur violet, petites bananes vertes, gros régime vert, puis jaune. Un **clic droit sur un régime jaune** donne 3 à 5 bananes, et le régime repart du bouton. Casser un régime pas mûr ne donne rien. Si les feuilles au-dessus sont coupées, le régime tombe.
 
-- **Banane** : se mange telle quelle et laisse **une peau**. Posée au sol, elle fait glisser quiconque marche dessus (*zwouip*) : le joueur se retrouve sur le dos, avec des étoiles qui tournent (espace pour se relever). Les créatures glissent aussi. Un joueur accroupi passe sans glisser.
+- **Banane** : se mange telle quelle et laisse **une peau**. Posée au sol, elle fait glisser quiconque marche dessus (*zwouip*) : le joueur se retrouve sur le dos, avec des étoiles qui tournent (espace pour se relever). Les créatures glissent aussi : elles s'allongent sur le côté avec des étoiles qui tournent au-dessus d'elles, puis se relèvent au bout de 3 secondes. Un joueur accroupi passe sans glisser.
 - **Pain à la banane** : 2 bananes, du blé et du sucre.
 - **Chips de banane** : une banane cuite au four, au fumoir ou au feu de camp.
 - Le **tronc de bananier** donne 3 ficelles à l'établi.
