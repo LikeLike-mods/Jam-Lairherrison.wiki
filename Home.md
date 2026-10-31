@@ -1,4 +1,4 @@
-Bienvenue sur le wiki de **The Shell**, un mod réalisé pour la jam (NeoForge 1.21.1).
+Bienvenue sur le wiki de **The Shell**, un mod réalisé une mod jam (NeoForge 1.21.1).
 
 Le mod ajoute un archipel tropical en surface et, en dessous, des abysses sombres où règnent la pression et d'étranges créatures.
 
