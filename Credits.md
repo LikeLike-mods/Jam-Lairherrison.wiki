@@ -15,4 +15,4 @@ Le bruit des vagues vient de l'enregistrement "Ocean Waves on a Tropical Beach" 
  - Blockbench pour les modèles
  - Paint.NET & Aseprite pour les textures
 
-Une partie du code ont été faits avec l'aide d'une IA.
+Une partie du code ont été imaginé avec l'aide d'une IA et intégré correctement par la suite.
